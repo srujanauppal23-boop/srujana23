@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+scan_history.csv
+trusted_networks.json
+.streamlit/secrets.toml
